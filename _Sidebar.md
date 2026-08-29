@@ -23,13 +23,8 @@
 - [expo](expo)
 - [go-chi](go-chi)
 - [nextjs](nextjs)
+- [visual-qa](visual-qa)
 
 **Process skills**
 - [spec-driven](spec-driven)
-
-**Per-repo skills**
-- [bot-engineer](bot-engineer)
-- [deepcut-platform](deepcut-platform)
-- [go-bot](go-bot)
-- [ui-engineer](ui-engineer)
 
